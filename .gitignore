@@ -1,0 +1,5 @@
+*.bak
+.qmlls.ini
+.DS_Store
+*~
+*.swp
