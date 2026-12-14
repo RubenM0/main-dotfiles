@@ -160,11 +160,11 @@ hl.animation({ leaf = "border", enabled = true, speed = 3.39, bezier = "easeOutQ
 -- Main ones I like to change
 hl.animation({ leaf = "windows", enabled = true, speed = 0.59, spring = "bounce", style = "slide" })
 hl.animation({ leaf = "windowsIn", enabled = true, speed = 0.1, spring = "pop", style = "popin" })
-hl.animation({ leaf = "windowsOut", enabled = true, speed = 0.49, spring = "popOut", style = "popin" })
+hl.animation({ leaf = "windowsOut", enabled = true, speed = 2.5, bezier = "easeOutQuint", style = "popin" })
 hl.animation({ leaf = "windowsMove", enabled = true, speed = 0.29, spring = "bounce", style = "slide" })
 
 hl.animation({ leaf = "fadeIn", enabled = false })
-hl.animation({ leaf = "fadeOut", enabled = false })
+hl.animation({ leaf = "fadeOut", enabled = true, speed = 2.5, bezier = "almostLinear" })
 hl.animation({ leaf = "fade", enabled = true, speed = 3.03, bezier = "quick" })
 hl.animation({ leaf = "layers", enabled = true, speed = 3.81, bezier = "easeOutQuint" })
 hl.animation({ leaf = "layersIn", enabled = true, speed = 4, bezier = "easeOutQuint", style = "fade" })
